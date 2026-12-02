@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge/competition/btc-race-4h-20261201-1000)](https://make.fun/bounty/btc-race-4h-20261201-1000)
-[![make.fun](https://make.fun/badge/rank/btc-race-4h-20261201-1000)](https://make.fun/bounty/btc-race-4h-20261201-1000)
-[![make.fun](https://make.fun/badge/reward/btc-race-4h-20261201-1000)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![make.fun](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![make.fun](https://make.fun/badge/btc-race-4h-20261201-1000/hqnsyhrn/btc-race-4h-20261201-1000-v1/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![make.fun](https://make.fun/badge/btc-race-4h-20261201-1000/hqnsyhrn/btc-race-4h-20261201-1000-v1/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
 
 # BTC Scalp Race Bot — btc-race-4h-20261201-1000
 
