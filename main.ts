@@ -103,10 +103,15 @@ class RaceBot {
       const hardHit = gainBps < HARD_BPS;
       const revHit = this.e5 < this.e13 && gainBps < 30;
       if (trailHit || hardHit || revHit) {
-        const wasWin = gainBps > 0;
-        this.losses = wasWin ? 0 : this.losses + 1;
-        if (this.losses >= 2) this.coolUntilBar = i + 10;
-        this.losses = wasWin ? 0 : this.losses;
+        if (gainBps > 0) {
+          this.losses = 0;
+        } else {
+          this.losses += 1;
+          if (this.losses >= 2) {
+            this.coolUntilBar = i + 10;
+            this.losses = 0;
+          }
+        }
         this.soldTp1 = false;
         this.soldTp2 = false;
         this.lastTradeBar = i;
